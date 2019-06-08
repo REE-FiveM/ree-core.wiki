@@ -27,18 +27,18 @@
 | ACTIVITIES         | 37           | ![ACTIVITIES](https://docs.fivem.net/blips/radar_activities.png)      |
 | RACE_FLAG          | 38           | ![RACE_FLAG](https://docs.fivem.net/blips/radar_raceflag.png)      |
 | SAFEHOUSE          | 40           | ![SAFEHOUSE](https://docs.fivem.net/blips/radar_safehouse.png)      |
-| POLICE             | 41           |       |
-| POLICE_CHASE       | 42           |       |
-| POLICE_HELI        | 43           |       |
-| BOMB               | 44           |       |
-| SNITCH             | 47           |       |
-| PLANNING_LOCATIONS | 48           |       |
-| CAR_STEAL          | 50           |       |
-| CRIME_DRUGS        | 51           |       |
-| CRIME_HOLDUPS      | 52           |       |
-| CRIME_PLAYER       | 54           |       |
-| COP_PATROL         | 56           |       |
-| COP_PLAYER         | 57           |       |
+| POLICE             | 41           | ![POLICE](https://docs.fivem.net/blips/radar_police.png)      |
+| POLICE_CHASE       | 42           | ![POLICE_CHASE](https://docs.fivem.net/blips/radar_police_chase.png)      |
+| POLICE_HELI        | 43           | ![POLICE_HELI](https://docs.fivem.net/blips/radar_police_heli.png)      |
+| BOMB               | 44           | ![BOMB](https://docs.fivem.net/blips/radar_bomb_a.png)      |
+| SNITCH             | 47           | ![SNITCH](https://docs.fivem.net/blips/radar_snitch.png)      |
+| PLANNING_LOCATIONS | 48           | ![PLANNING_LOCATIONS](https://docs.fivem.net/blips/radar_planning_locations.png)      |
+| CAR_STEAL          | 50           | ![CAR_STEAL](https://docs.fivem.net/blips/radar_crim_carsteal.png)      |
+| CRIME_DRUGS        | 51           | ![CRIME_DRUGS](https://docs.fivem.net/blips/radar_crim_drugs.png)      |
+| CRIME_HOLDUPS      | 52           | ![CRIME_HOLDUPS](https://docs.fivem.net/blips/radar_crim_holdups.png)      |
+| CRIME_PLAYER       | 54           | ![CRIME_PLAYER](https://docs.fivem.net/blips/radar_crim_player.png)      |
+| COP_PATROL         | 56           | ![COP_PATROL](https://docs.fivem.net/blips/radar_cop_patrol.png)      |
+| COP_PLAYER         | 57           | ![COP_PLAYER](https://docs.fivem.net/blips/radar_cop_player.png)      |
 | WANTED_STAR        | 58           |       |
 | HEIST              | 59           |       |
 | POLICE_STATION     | 60           |       |
