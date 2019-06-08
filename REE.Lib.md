@@ -4,7 +4,7 @@ A series of exported functions that provide common useful functionality (especia
 
 ## REE.Lib.Coords
 
-#### GetDistanceBetweenPedAndBlip(ped, blip, calc_z)
+### GetDistanceBetweenPedAndBlip(ped, blip, calc_z)
 
 **Parameters:**
 * **ped** (`float`) - The player ped used to calculate the distance
@@ -15,7 +15,7 @@ Given a ped and a blip table, will determine the distance between the two object
 
 ## REE.Lib.Render
 
-#### **RenderMapBlip**(blip, icon, color, text)
+### **RenderMapBlip**(blip, icon, color, text)
 
 **Parameters:**
 * **blip** (`table{1,2,3}`) - The blip data to render
@@ -23,7 +23,7 @@ Given a ped and a blip table, will determine the distance between the two object
 * **color** (`float`) - The color to display the blip as
 * **text** (`string`) - The text to display for the blip
 
-#### **RenderMapBlipInRange**(ped, blip, range, icon, color, text)
+### **RenderMapBlipInRange**(ped, blip, range, icon, color, text)
 
 **Parameters:**
 * **ped** (`float`) - The player ped to render the blip for
