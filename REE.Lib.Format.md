@@ -1,5 +1,5 @@
 # REE.Lib.Format
-## FormatNumbersWithCommas(amount)
+## FormatNumberWithCommas(amount)
 This will format a number with commas (American style). Example: `10000 -> 10,000`
 
 > **Parameters:**
