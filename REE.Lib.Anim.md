@@ -1,7 +1,4 @@
 # REE.Lib.Anim
-A series of exported functions that provide common useful functionality (especially in relation to extending REE).
-
-## REE.Lib.Anim
 These functions are helper functions for interacting with player animations and emotes.
 
 > ### Example: Playing an Emote
