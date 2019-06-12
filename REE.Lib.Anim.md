@@ -1,4 +1,4 @@
-# REE.Lib
+# REE.Lib.Anim
 A series of exported functions that provide common useful functionality (especially in relation to extending REE).
 
 ## REE.Lib.Anim
